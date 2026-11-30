@@ -43,6 +43,7 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 - - -
 ### Instalación:
 **Instalación directa:**
+
 ```bash
 py -m pip install "git+https://github.com/ToxiPain/Snakechat.git"
 ```
@@ -50,6 +51,7 @@ py -m pip install "git+https://github.com/ToxiPain/Snakechat.git"
 ```txt
 snakechat @ git+https://github.com/ToxiPain/Snakechat.git
 ```
+
 - - -
 ### Ejemplo de uso:
 **Crear la instancia de `SnakeChatClient` e inicializar:**
