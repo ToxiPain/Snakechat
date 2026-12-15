@@ -59,11 +59,14 @@ snakechat @ git+https://github.com/ToxiPain/Snakechat.git
 import asyncio
 from client import SnakeChatClient
 
+# Carpeta de tu proyecto donde se guarda la sesión (ponle el nombre que quieras)
+AUTH_DIR = "mi_sesion"
+
 # Vinculación por QR (Default):
-client = SnakeChatClient(debug=False)
+client = SnakeChatClient(debug=False, auth_dir=AUTH_DIR)
 
 # Vinculación por Pairing Code (8 dígitos):
-# client = SnakeChatClient(debug=False, phone_number="505874182xx")
+# client = SnakeChatClient(debug=False, phone_number="505874182xx", auth_dir=AUTH_DIR)
 
 # Escuchar cuando la conexión esté lista:
 @client.on("ready")
